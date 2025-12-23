@@ -5,9 +5,6 @@
     }
 });
 
-/**
- * LÓGICA DO CALENDÁRIO
- */
 let currentDate = new Date();
 
 function initCalendar() {
